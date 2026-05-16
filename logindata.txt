@@ -1,0 +1,6 @@
+*cd "c:\Users\R.H Laptop\OneDrive\Desktop\login page\" ; if ($?) { g++ loginpage.cpp -o loginpage } ; if ($?) { .\loginpage }*cd "c:\Users\R.H Laptop\OneDrive\Desktop\login page\" ; if ($?) { g++ loginpage.cpp -o loginpage } ; if ($?) { .\loginpage }
+*ali*cd "c:\Users\R.H Laptop\OneDrive\Desktop\login page\" ; if ($?) { g++ loginpage.cpp -o loginpage } ; if ($?) { .\loginpage }
+*noumandhair@gmail.com*cd "c:\Users\R.H Laptop\OneDrive\Desktop\login page\" ; if ($?) { g++ loginpage.cpp -o loginpage } ; if ($?) { .\loginpage }
+*cd "c:\Users\R.H Laptop\OneDrive\Desktop\login page\" ; if ($?) { g++ loginpage.cpp -o loginpage } ; if ($?) { .\loginpage }*cd "c:\Users\R.H Laptop\OneDrive\Desktop\login page\" ; if ($?) { g++ loginpage.cpp -o loginpage } ; if ($?) { .\loginpage }
+nouman*noumandhair@gmail.com*1234
+hassan*ha32s@gmail.com*hassana
